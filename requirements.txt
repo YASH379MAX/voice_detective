@@ -1,0 +1,6 @@
+gradio
+librosa
+numpy
+scikit-learn
+joblib
+soundfile
